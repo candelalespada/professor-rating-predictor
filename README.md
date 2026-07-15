@@ -13,7 +13,7 @@ Review platforms collect thousands of qualitative comments that are time-consumi
 - Built a transformer encoder from scratch (embedding layer + self-attention layers + linear classification head) — no pretrained language models used
 - Trained using AdamW optimizer and cross-entropy loss over 15 epochs
 
-  ## Tech Stack
+## Tech Stack
 
 - Python
 - PyTorch
