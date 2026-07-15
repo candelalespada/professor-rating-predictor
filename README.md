@@ -1,5 +1,6 @@
 # professor-rating-predictor
 Link to Report: https://docs.google.com/presentation/d/17eaHn9dc-gr_7manmYMh8Q5o1frvZO0rAgm-J7hiPG0/edit?usp=sharing
+
 A transformer-based text classification model that predicts a professor's star rating (1–5) directly from the text of student reviews, trained from scratch in PyTorch.
 
 ## Problem
